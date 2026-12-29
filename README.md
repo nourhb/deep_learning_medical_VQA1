@@ -1,5 +1,13 @@
 # 🧠 Deep Learning for Medical Visual Question Answering (VQA)
 
+## Screenshots
+
+![Project diagrams from the repo](screenshots/diagrams.png)
+![Project diagrams on mobile](screenshots/mobile.png)
+
+Design diagrams and app images that are stored in this repository (medgastro1/), shown on a summary page. The Flutter app itself was not run for these captures.
+
+
 ## 📌 Overview
 This project focuses on **Medical Visual Question Answering (VQA)** using deep learning techniques.  
 The goal is to build a system capable of analyzing medical images (e.g., X-rays, CT scans) and answering clinically relevant questions in natural language.
